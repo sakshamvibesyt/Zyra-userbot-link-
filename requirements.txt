@@ -1,0 +1,7 @@
+telethon
+aiohttp
+motor
+cryptography
+Pillow
+python-dotenv
+aiohttp
